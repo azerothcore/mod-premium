@@ -6,6 +6,7 @@
 #include "ScriptedGossip.h"
 #include "ScriptMgr.h"
 #include "Spell.h"
+#include "TemporarySummon.h"
 
 enum Vendors
 {
