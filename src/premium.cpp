@@ -7,6 +7,7 @@
 #include "ScriptMgr.h"
 #include "Spell.h"
 #include "TemporarySummon.h"
+#include "WorldSession.h"
 
 enum Vendors
 {
