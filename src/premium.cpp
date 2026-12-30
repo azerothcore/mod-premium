@@ -1,4 +1,5 @@
 #include "Config.h"
+#include "DatabaseEnv.h"
 #include "Define.h"
 #include "GossipDef.h"
 #include "Item.h"
